@@ -9,7 +9,7 @@ function User () {
 
 function newUser (firstName, lastName) {
     if(firstName && lastName){
-        return `New User - ${firstName, lastName}`
+        return `New User - ${firstName, lastName}`;
     }else{
         throw new Error("please pass arguments")
     }
